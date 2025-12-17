@@ -149,7 +149,7 @@ export default function VideoDetails() {
     return (
         <div className="w-full h-full dark:bg-black dark:text-white">
             <VideoLookupBar/>
-            <div className="flex items-start gap-5 w-full px-6 pb-20">
+            <div className="flex items-start justify-center gap-5 w-full px-6 pb-20">
                 <div>
                     <video controls  poster={videoData[0]?.thumbnail} src={videoData[0]?.videoFile} className="w-[80rem] h-[40rem] border border-gray-200 rounded-2xl object-fill"></video>
                     <div className="mt-5">
